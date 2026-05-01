@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+
+# IntelliJ
+.idea/
+*.iml
+out/
+
+# Java / Maven
+target/
+*.class
+
+# Logs
+*.log
+
+# Temp
+*.swp
+*.swo
+*~

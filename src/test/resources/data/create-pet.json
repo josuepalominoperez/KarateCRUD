@@ -1,0 +1,18 @@
+{
+  "id": "#(data.id)",
+  "category": {
+    "id": "#(data.categoryId)",
+    "name": "#(data.categoryName)"
+  },
+  "name": "#(data.name)",
+  "photoUrls": [
+    "#(data.photoUrl)"
+  ],
+  "tags": [
+    {
+      "id": "#(data.tagId)",
+      "name": "#(data.tagName)"
+    }
+  ],
+  "status": "#(data.status)"
+}
